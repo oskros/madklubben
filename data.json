@@ -4926,6 +4926,248 @@
      "restaurant"
     ]
    }
+  },
+  {
+   "group": "ida",
+   "people": 2,
+   "closed": false,
+   "album": null,
+   "price": 2200,
+   "outOfPocket": null,
+   "menu": [
+    "Beef Tartare, Pan Brioche, Estragon Mayo",
+    "Celeriac & Mushrooms shot",
+    "Parmigiano Reggiano 30 months sphere, Roasted Tomatoes sauce",
+    "The Boutique Platter",
+    "Fake Agnolotti (Agnolotti with Guinea Fowl, Black Garlic gel, Demi Glace, Clementine zest)",
+    "Ferraresi sull’Appennino (Ravioli with Pumpkins and Amaretti, Butter, Lemon Thyme, Black Truffle)",
+    "The Signature (Tortellini with 30 months Parmigiano Cream, Balsamico and Truffle “Caviar”)",
+    "Traditional Tiramisu / Chestnuts Flan, Salted Caramel"
+   ],
+   "photos": [
+    "1a2382bd5e7-0.jpg",
+    "1a2382bd5e7-1.jpg",
+    "1a2382bd5e7-2.jpg",
+    "1a2382bd5e7-3.jpg",
+    "1a2382bd5e7-4.jpg",
+    "1a2382bd5e7-5.jpg",
+    "1a2382bd5e7-6.jpg",
+    "1a2382bd5e7-7.jpg",
+    "1a2382bd5e7-8.jpg",
+    "1a2382bd5e7-9.jpg",
+    "1a2382bd5e7-10.jpg",
+    "1a2382bd5e7-11.jpg"
+   ],
+   "id": "2026-boutique-emilia",
+   "date": "2026-12-02",
+   "restaurant": "Boutique Emilia",
+   "website": "https://boutiqueemilia.com/",
+   "address": "Frederiksholms Kanal 4, 1220 København K",
+   "lat": 55.6767,
+   "lon": 12.5766,
+   "note": "Med Ida. Lille italiensk restaurant med 16 pladser og køkken fra Emilia-Romagna, drevet af et par fra Bologna. Vi fik 7 courses Experience til 650,- p.p.",
+   "photoCourses": {
+    "1a2382bd5e7-1.jpg": [
+     0
+    ],
+    "1a2382bd5e7-2.jpg": [
+     1,
+     2
+    ],
+    "1a2382bd5e7-3.jpg": [
+     3
+    ],
+    "1a2382bd5e7-4.jpg": [
+     3
+    ],
+    "1a2382bd5e7-5.jpg": [
+     4
+    ],
+    "1a2382bd5e7-6.jpg": [
+     4
+    ],
+    "1a2382bd5e7-7.jpg": [
+     5
+    ],
+    "1a2382bd5e7-8.jpg": [
+     6
+    ],
+    "1a2382bd5e7-9.jpg": [
+     6
+    ],
+    "1a2382bd5e7-10.jpg": [
+     7
+    ],
+    "1a2382bd5e7-11.jpg": [
+     7
+    ]
+   },
+   "dishTags": {
+    "Beef Tartare, Pan Brioche, Estragon Mayo": [
+     "Snack",
+     "Okse",
+     "Brød"
+    ],
+    "Celeriac & Mushrooms shot": [
+     "Snack",
+     "Grønt",
+     "Svampe"
+    ],
+    "Parmigiano Reggiano 30 months sphere, Roasted Tomatoes sauce": [
+     "Snack",
+     "Ost"
+    ],
+    "The Boutique Platter": [
+     "Forret",
+     "Svin",
+     "Brød"
+    ],
+    "Fake Agnolotti (Agnolotti with Guinea Fowl, Black Garlic gel, Demi Glace, Clementine zest)": [
+     "Forret",
+     "Pasta & ris",
+     "Fjerkræ"
+    ],
+    "Ferraresi sull’Appennino (Ravioli with Pumpkins and Amaretti, Butter, Lemon Thyme, Black Truffle)": [
+     "Forret",
+     "Pasta & ris",
+     "Grønt",
+     "Svampe"
+    ],
+    "The Signature (Tortellini with 30 months Parmigiano Cream, Balsamico and Truffle “Caviar”)": [
+     "Hovedret",
+     "Pasta & ris",
+     "Ost"
+    ],
+    "Traditional Tiramisu / Chestnuts Flan, Salted Caramel": [
+     "Dessert",
+     "Nødder"
+    ]
+   },
+   "photoTags": {
+    "1a2382bd5e7-0.jpg": [
+     "menukort",
+     "priser"
+    ],
+    "1a2382bd5e7-1.jpg": [
+     "Okse",
+     "Brød",
+     "tatar",
+     "brioche",
+     "estragon",
+     "mayonnaise",
+     "rød",
+     "hvid",
+     "brun"
+    ],
+    "1a2382bd5e7-2.jpg": [
+     "Grønt",
+     "Svampe",
+     "Ost",
+     "svampe",
+     "selleri",
+     "kroket",
+     "tomatsauce",
+     "persille",
+     "brun",
+     "orange",
+     "grøn"
+    ],
+    "1a2382bd5e7-3.jpg": [
+     "Svin",
+     "Brød",
+     "charcuteri",
+     "skinke",
+     "salami",
+     "coppa",
+     "tigelle",
+     "træbræt",
+     "rød",
+     "lyserød",
+     "hvid"
+    ],
+    "1a2382bd5e7-4.jpg": [
+     "Svin",
+     "Brød",
+     "charcuteri",
+     "salami",
+     "coppa",
+     "tigelle",
+     "mønster",
+     "rød",
+     "lyserød",
+     "hvid"
+    ],
+    "1a2382bd5e7-5.jpg": [
+     "Pasta & ris",
+     "Fjerkræ",
+     "agnolotti",
+     "sort pasta",
+     "flødesauce",
+     "citrusskal",
+     "sort",
+     "hvid",
+     "brun"
+    ],
+    "1a2382bd5e7-6.jpg": [
+     "Pasta & ris",
+     "Fjerkræ",
+     "agnolotti",
+     "sort pasta",
+     "flødesauce",
+     "citrusskal",
+     "sort",
+     "hvid",
+     "brun"
+    ],
+    "1a2382bd5e7-7.jpg": [
+     "Pasta & ris",
+     "Grønt",
+     "Svampe",
+     "ravioli",
+     "trøffel",
+     "smørsauce",
+     "timian",
+     "gul",
+     "brun"
+    ],
+    "1a2382bd5e7-8.jpg": [
+     "Pasta & ris",
+     "Ost",
+     "tortellini",
+     "parmesancreme",
+     "balsamicoperler",
+     "hvid",
+     "brun"
+    ],
+    "1a2382bd5e7-9.jpg": [
+     "Pasta & ris",
+     "Ost",
+     "tortellini",
+     "parmesancreme",
+     "balsamicoperler",
+     "hvid",
+     "brun"
+    ],
+    "1a2382bd5e7-10.jpg": [
+     "Dessert",
+     "Nødder",
+     "flan",
+     "kastanje",
+     "karamelsauce",
+     "ske",
+     "hvid",
+     "gul"
+    ],
+    "1a2382bd5e7-11.jpg": [
+     "Dessert",
+     "tiramisu",
+     "kakao",
+     "glas",
+     "mascarpone",
+     "brun",
+     "hvid"
+    ]
+   }
   }
  ],
  "ideas": [
